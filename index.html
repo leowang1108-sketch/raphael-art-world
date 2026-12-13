@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>畫框之外：拉斐爾的藝術世界</title>
+  <style>
+    :root{--ink:#21140f;--gold:#c9a050;--cream:#f4ebd9;--wine:#281316}
+    *{box-sizing:border-box} body{margin:0;background:#150c0d;color:#f7f1e5;font-family:"Noto Serif TC",Georgia,serif}
+    header{position:sticky;top:0;z-index:20;padding:.8rem 4%;background:#180d0e;border-bottom:1px solid #c9a05066}
+    h1{margin:.2rem 0;font-size:clamp(1.15rem,3vw,1.8rem)} nav{display:flex;gap:.5rem;flex-wrap:wrap}
+    nav button{border:1px solid #c9a05066;border-radius:6px;background:#281316;color:#d7c59f;padding:.55rem .8rem;cursor:pointer}
+    nav button.active{background:#c9a050;color:#21140f;font-weight:bold}
+    main{max-width:1280px;margin:auto;padding:1.2rem 4% 3rem}.section{display:none}.section.active{display:block}
+    .hero{text-align:center;margin-bottom:1.2rem}.hero p{color:#cbbba0}
+    .frame{border:10px solid #4b3315;border-radius:8px;background:#0d0808;box-shadow:0 20px 50px #000}
+    .art{width:100%;max-height:72vh;object-fit:contain;display:block}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .card{border:1px solid #c9a05066;border-radius:9px;overflow:hidden;background:#211416}
+    .card img{width:100%;height:220px;object-fit:cover;background:#10090a}.card div{padding:1rem}.card h3{color:#ebd29b;margin:.1rem 0}
+    .card p{color:#ddd0b7;font-size:.92rem}.card small{color:#c9a050}
+    .timeline{max-width:900px;margin:auto;padding:1.5rem;background:var(--cream);color:var(--ink);border:3px solid var(--gold);border-radius:8px}
+    .event{border-left:3px solid var(--gold);padding:.2rem 1rem;margin:1.2rem 0}.event h3{margin:.2rem 0}.event p{line-height:1.8}
+    button.talk{border:1px solid #8c6723;border-radius:18px;padding:.45rem .8rem;background:#3d2217;color:#fff;cursor:pointer;margin-top:.5rem}
+    .video{max-width:980px;margin:0 auto 1.2rem;border:1px solid #c9a050;border-radius:8px;overflow:hidden}
+    .video iframe{width:100%;aspect-ratio:16/9;border:0}.video p{padding:.5rem 1rem;color:#cbbba0}
+    footer{text-align:center;border-top:1px solid #c9a05033;padding:1.2rem;color:#cbbba0;font-size:.85rem}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>《畫框之外：拉斐爾的藝術世界》</h1>
+    <nav>
+      <button class="active" data-target="hall1">I. 雅典學院</button>
+      <button data-target="hall2">II. 詩意動態</button>
+      <button data-target="hall3">III. 大師生平</button>
+    </nav>
+  </header>
+  <main>
+    <section class="section active" id="hall1">
+      <div class="hero"><h2>第一展區：哲學的聖殿《雅典學院》</h2><p>柏拉圖指向理念世界，亞里斯多德則掌心朝下，象徵重視現實與經驗。</p></div>
+      <div class="frame"><img class="art" alt="拉斐爾《雅典學院》" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Raphael_School_of_Athens.jpg"></div>
+    </section>
+    <section class="section" id="hall2">
+      <div class="hero"><h2>第二展區：神話與聖母的詩意</h2></div>
+      <div class="video"><iframe title="Raphael exhibition" allowfullscreen loading="lazy" src="https://www.youtube-nocookie.com/embed/y5vnCnB4JcE"></iframe><p>影片由 The Metropolitan Museum of Art 發布。</p></div>
+      <div class="grid" id="works"></div>
+    </section>
+    <section class="section" id="hall3">
+      <div class="hero"><h2>第三展區：拉斐爾生平年表</h2></div>
+      <div class="timeline">
+        <div class="event"><small>1483–1504</small><h3>烏爾比諾與佩魯賈</h3><p>出生於烏爾比諾，父親為宮廷畫師；少年時拜入佩魯吉諾門下，奠定清澈柔和的畫風。</p><button class="talk" data-text="拉斐爾出生於烏爾比諾，少年時拜入佩魯吉諾門下，奠定清澈柔和的畫風。">播放語音導覽</button></div>
+        <div class="event"><small>1504–1508</small><h3>佛羅倫斯黃金時期</h3><p>深入研究達文西與米開朗基羅，創作《草地上的聖母》《金翅雀聖母》等經典聖母像。</p><button class="talk" data-text="拉斐爾在佛羅倫斯深入研究達文西與米開朗基羅，創作了多幅經典聖母像。">播放語音導覽</button></div>
+        <div class="event"><small>1508–1520</small><h3>羅馬梵蒂岡巔峰</h3><p>受教宗儒略二世禩聘，在梵蒂岡創作《雅典學院》等恢弘壁畫，並參與聖伯多祿大殿建築工程。</p><button class="talk" data-text="拉斐爾受教宗儒略二世禩聘，在梵蒂岡創作雅典學院等恢弘壁畫。">播放語音導覽</button></div>
+      </div>
+    </section>
+  </main>
+  <footer>《畫框之外：拉斐爾的藝術世界》線上特展 · 圖像來源：Wikimedia Commons</footer>
+  <script>
+    const works=[
+      ["AR-01","《伽拉忒亞的凱旋》","https://upload.wikimedia.org/wikipedia/commons/c/c5/Rapha%C3%ABl_-_Triomphe_de_Galat%C3%A9e.jpg","海仙女伽拉忒亞駕馭貝殼戰車破浪前行。"],
+      ["AR-02","《草地上的聖母》","https://upload.wikimedia.org/wikipedia/commons/8/8d/Raphael_Madonna_of_the_Meadow.jpg","聖母與耶穌、施洗約翰形成寧靜優雅的群像。"],
+      ["AR-03","《西斯汀聖母》","https://upload.wikimedia.org/wikipedia/commons/e/eb/Raphael_-_Sistine_Madonna.jpg","聖母抱著聖嬰降臨雲端，展現成熟期宗教繪畫。"],
+      ["AR-04","《基督顯聖容》","https://upload.wikimedia.org/wikipedia/commons/5/51/Transfiguration_Raphael.jpg","上半部描繪基督顯聖，下半部呈現人間苦難。"],
+      ["AR-05","《金翅雀聖母》","https://upload.wikimedia.org/wikipedia/commons/d/dd/Raphael_Madonna_of_the_Goldfinch.jpg","聖母、耶穌與施洗約翰形成穩定的三角構圖。"],
+      ["AR-06","《阿爾巴聖母》","https://upload.wikimedia.org/wikipedia/commons/9/95/RaphaelAlba.jpg","圓形畫幅中的人物形成流暢的環狀構圖。"],
+      ["AR-07","《小考珀聖母》","https://upload.wikimedia.org/wikipedia/commons/1/1a/Raphael_-_The_small_Cowper_Madonna.jpg","親密安定的母子姿態與柔和風景相互呼應。"],
+      ["AR-08","《披紗女子》","https://upload.wikimedia.org/wikipedia/commons/0/0d/La_velada%2C_por_Rafael.jpg","細膩布料、柔和光線與沉靜神情。"],
+      ["AR-09","《聖體的爭辯》","https://upload.wikimedia.org/wikipedia/commons/0/0a/Raphael%27s_Disputation_of_the_Holy_Sacrament.jpg","天上與地上的教會群體共同圍繞聖體奧祕。"],
+      ["AR-10","《聖母的婚禮》","https://upload.wikimedia.org/wikipedia/commons/4/4b/Raphael_Marriage_of_the_Virgin.jpg","中央神殿與婚禮儀式構成清晰透視空間。"]
+    ];
+    document.getElementById("works").innerHTML=works.map(w=>`<article class="card"><img alt="${w[1]}" loading="lazy" src="${w[2]}"><div><small>${w[0]}</small><h3>${w[1]}</h3><p>${w[3]}</p></div></article>`).join("");
+    document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+      document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");
+      document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));document.getElementById(b.dataset.target).classList.add("active");
+    });
+    document.querySelectorAll(".talk").forEach(b=>b.onclick=()=>{
+      if(!("speechSynthesis" in window)) return alert("此瀏覽器不支援語音朗讀");
+      speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(b.dataset.text);u.lang="zh-TW";speechSynthesis.speak(u);
+    });
+  </script>
+</body>
+</html>
